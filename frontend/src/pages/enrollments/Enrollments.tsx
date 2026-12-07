@@ -55,7 +55,7 @@ interface EnrollmentApiResponse {
   data: Enrollment[];
 }
 
-const API_URL = "http://127.0.0.1:8001/api/enrollments";
+const API_URL = `${import.meta.env.VITE_API_URL || (import.meta.env.VITE_API_URL || "http://127.0.0.1:8001/api")}/enrollments`;
 
 export default function Enrollments() {
   const { t } = useLanguage();

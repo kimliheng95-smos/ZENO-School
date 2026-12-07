@@ -48,7 +48,7 @@ export default function AddStudentForm({
     const fetchClasses = async () => {
       try {
         const response = await fetch(
-          "http://127.0.0.1:8001/api/classes"
+          `${import.meta.env.VITE_API_URL || (import.meta.env.VITE_API_URL || "http://127.0.0.1:8001/api")}/classes`
         );
 
         if (!response.ok) {
@@ -106,7 +106,7 @@ export default function AddStudentForm({
       };
 
       const response = await fetch(
-        "http://127.0.0.1:8001/api/students",
+        `${import.meta.env.VITE_API_URL || (import.meta.env.VITE_API_URL || "http://127.0.0.1:8001/api")}/students`,
         {
           method: "POST",
           headers: {

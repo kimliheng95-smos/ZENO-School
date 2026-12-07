@@ -41,7 +41,7 @@ interface StudentApiResponse {
   data: Student[];
 }
 
-const API_URL = "http://127.0.0.1:8001/api/students";
+const API_URL = `${import.meta.env.VITE_API_URL || (import.meta.env.VITE_API_URL || "http://127.0.0.1:8001/api")}/students`;
 
 export default function Students() {
   const { lang, t } = useLanguage();

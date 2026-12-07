@@ -39,7 +39,7 @@ interface EditEnrollmentFormProps {
   onUpdated: () => void;
 }
 
-const API_URL = "http://127.0.0.1:8001/api";
+const API_URL = (import.meta.env.VITE_API_URL || "http://127.0.0.1:8001/api");
 
 export default function EditEnrollmentForm({
   enrollmentId,

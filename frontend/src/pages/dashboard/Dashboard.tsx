@@ -28,7 +28,7 @@ import StatsCards, {
 } from "../../components/dashboard/StatsCards";
 import { useLanguage } from "../../contexts/LanguageContext";
 
-const API_URL = "http://127.0.0.1:8001/api";
+const API_URL = (import.meta.env.VITE_API_URL || "http://127.0.0.1:8001/api");
 
 interface RecentActivity {
   id: string;
