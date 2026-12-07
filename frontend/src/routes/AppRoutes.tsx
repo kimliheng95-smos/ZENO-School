@@ -23,7 +23,7 @@ import Settings from "../pages/settings/Settings";
 
 export default function AppRoutes() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Routes>
         {/* Dashboard */}
         <Route
